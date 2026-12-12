@@ -483,3 +483,9 @@
   border: 1px solid rgba(200,150,62,.25); max-width: 880px; }
 .stock-strip .detail-h3 { margin: 0 0 8px; }
 .stock-strip p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--body, #45505c); }
+
+/* ---------- 产品页 → 现货款号 交叉链接 ---------- */
+.stock-link { margin: 18px 0 6px; padding: 14px 16px; border-radius: 8px; background: rgba(242,193,78,.08);
+  border: 1px solid rgba(242,193,78,.28); max-width: 760px; }
+.stock-link p { margin: 0; font-size: 14px; line-height: 1.7; color: var(--body, #45505c); }
+.stock-link strong { color: var(--ink, #16222e); }
