@@ -466,3 +466,20 @@
 .buy-note .detail-h3 { margin-top: 0; }
 .buy-note p { margin: 0; font-size: 15px; line-height: 1.75; color: var(--body, #45505c); }
 @media (max-width: 640px) { .buy-note { padding: 16px 18px; } }
+
+
+/* ---------- 常备现货款（/stock-fabrics/） ---------- */
+.stock-table td { vertical-align: middle; }
+.stock-table img { border-radius: 6px; object-fit: cover; display: block; }
+.stock-slug { font-size: 12px; color: var(--muted, #7a848f); letter-spacing: .02em; }
+.stock-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.stock-shot { margin: 0; border-radius: 8px; overflow: hidden; background: #0d1218; }
+.stock-shot img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; }
+.stock-thumb img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; border-radius: 8px; }
+@media (max-width: 760px) { .stock-gallery { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- /fabrics/ 现货入口条 ---------- */
+.stock-strip { margin: 34px 0 0; padding: 22px 24px; border-radius: 10px; background: rgba(200,150,62,.07);
+  border: 1px solid rgba(200,150,62,.25); max-width: 880px; }
+.stock-strip .detail-h3 { margin: 0 0 8px; }
+.stock-strip p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--body, #45505c); }
