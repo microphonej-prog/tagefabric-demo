@@ -495,3 +495,9 @@
   border-radius:6px; background:#eef1f4; color:#6b7783; font-size:12px; letter-spacing:.04em; }
 .stock-noimg-box { padding:22px; border:1px dashed var(--line,#d7dde3); border-radius:8px; color:#5a6672; }
 .stock-noimg-box p { margin:0; font-size:14px; line-height:1.7; }
+
+/* ---------- 首页现货卡 ---------- */
+.stock-card .product-thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+.stock-card h3 a { color: inherit; }
+.stock-noimg-lg { display:flex; align-items:center; justify-content:center; height:100%;
+  font-size:13px; letter-spacing:.08em; color:#6b7783; background:#eef1f4; }
