@@ -497,6 +497,7 @@
 .stock-noimg-box p { margin:0; font-size:14px; line-height:1.7; }
 
 /* ---------- 首页现货卡 ---------- */
+.stock-card .product-thumb { aspect-ratio: 4 / 3; overflow: hidden; }
 .stock-card .product-thumb img { width:100%; height:100%; object-fit:cover; display:block; }
 .stock-card h3 a { color: inherit; }
 .stock-noimg-lg { display:flex; align-items:center; justify-content:center; height:100%;
